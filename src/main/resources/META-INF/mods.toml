@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="clanskonoha"
+version="1.0.0"
+displayName="Narutoto - Clãs de Konoha"
+authors="Pedro"
+description='''Addon para Narutoto 0.4.1: distritos dos quatro clãs, população ninja e missões de eliminação.'''
+
+[[dependencies.clanskonoha]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.clanskonoha]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.clanskonoha]]
+modId="narutoto"
+mandatory=true
+versionRange="[0.4.1,)"
+ordering="AFTER"
+side="BOTH"
